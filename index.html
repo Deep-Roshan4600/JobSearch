@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JobFit Lite</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="page-header">
+    <div class="container">
+      <p class="eyebrow">A tiny job matching demo</p>
+      <h1>Find work that fits where you want to go.</h1>
+      <p>Enter your skills and interests to see matching sample jobs.</p>
+    </div>
+  </header>
+  <main class="container layout">
+    <section class="panel">
+      <h2>Your profile</h2>
+      <p>Enter a few skills and interests, separated by commas.</p>
+      <form id="profile-form">
+        <label for="skills">Skills you have</label>
+        <input id="skills" placeholder="Python, SQL, writing" autocomplete="off">
+        <label for="interests">Work you are curious about</label>
+        <textarea id="interests" placeholder="search, data, helping customers"></textarea>
+        <label for="location">Preferred location</label>
+        <input id="location" placeholder="Bengaluru or Remote" autocomplete="off">
+        <button type="submit">Find matching jobs</button>
+      </form>
+      <p class="hint">Your profile is saved in this browser. This demo uses sample jobs.</p>
+    </section>
+    <section class="recommendations">
+      <h2>Recommended jobs</h2>
+      <p id="status" aria-live="polite">Add a few skills to get started.</p>
+      <div id="results" class="cards"><div class="empty">Your matches will appear here.</div></div>
+    </section>
+  </main>
+  <footer class="container">JobFit Lite · Demo data · Scores are a simple guide, not a hiring decision.</footer>
+</body>
+</html>

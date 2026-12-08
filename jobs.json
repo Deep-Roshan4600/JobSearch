@@ -1,0 +1,8 @@
+[
+  {"id":1,"title":"Junior Python Developer","company":"Northstar Labs","location":"Bengaluru, India","type":"Full-time","skills":["Python","SQL","Git","APIs"],"description":"Build backend features and APIs. Learn from an engineering team working on data products."},
+  {"id":2,"title":"Associate Data Analyst","company":"BrightPath Health","location":"Remote, India","type":"Full-time","skills":["SQL","Python","Excel","analytics"],"description":"Explore data, answer business questions, and explain findings with clear reports and charts."},
+  {"id":3,"title":"Machine Learning Intern","company":"Maple AI","location":"Pune, India","type":"Internship","skills":["Python","machine learning","statistics","APIs"],"description":"Help prototype recommendation and search features with guidance from experienced engineers."},
+  {"id":4,"title":"Backend Software Engineer","company":"Orbit Commerce","location":"Hyderabad, India","type":"Full-time","skills":["Python","APIs","databases","cloud"],"description":"Create reliable services for product search, checkout, and customer accounts."},
+  {"id":5,"title":"Product Support Associate","company":"Kindred Tools","location":"Remote, India","type":"Full-time","skills":["communication","SQL","problem solving","analytics"],"description":"Help customers solve problems and share recurring feedback with the product team."},
+  {"id":6,"title":"Search Quality Assistant","company":"Findwise","location":"Bengaluru, India","type":"Contract","skills":["research","writing","analytics","Python"],"description":"Review search results and suggest ways to make them more useful to job seekers."}
+]
